@@ -1,27 +1,14 @@
-# BeijingGoer
-
-## **Pictures**
-
-
-Jackson
-<img src="http://i.imgur.com/QwN5DWc.png" alt="alt text" width="250" height="250">
-Hana
-<img src="http://i.imgur.com/vK6lGtT.jpg" alt="alt text" width="250" height="250">
-
-
-Eiman
-<img src="http://i.imgur.com/tEZ2erm.jpg" alt="alt text" width="250" height="250">
-Luke
-<img src="http://i.imgur.com/IENJcKM.jpg" alt="alt text" width="250" height="250">
+# FinAssist
 
 ## **Team**
-* Hana: hs20139n@pace.edu, Product Owner, Developer and Tester
-* Jackson: jh69482n@pace.edu, Scrum Master, Developer and Tester
-* Luke: ld31080n@pace.edu, Auditor, Developer and Tester
-* Eiman: ea23287n@pace.edu, Content Manager, Developer and Tester
+* Shivani Gade: sgade@pace.edu, Developer, and Tester
+* Chinmay Deshpande: cd29588n@pace.edu, Developer, and Tester
+* Rohan Raygade: rr21209n@pace.edu, Developer, and Tester
+* Sayali Khare: sk16797n@pace.edu, Developer, and Tester
+* Ankit Mohokar: am97811n@pace.edu, Developer, and Tester
 
 ## **App Description**
-BeijingGoer is an app for any tourist to use while visiting Beijing. It will teach common mandarin words and phrases, random facts based on location, show the best places to eat, and view all nearby landmarks and attractions as well as the public transportation available.
+FinAssist is an app, built to solve your finance related queries with the help of a Chatbot(Online virtual Assistant), Track expenses, suggests a better way to manage your money, account and use blockchain technology to commit money transactions on the go.
 
 ## **Idea Proposal**
 <a href="https://docs.google.com/document/d/1ha83bSv60Jt7ubSKeOmzHp9yauhoO7mXklIufS0Uz1Q/edit">Idea Proposal</a>
