@@ -1,5 +1,7 @@
 # FinAssist
 
+## **Pictures**
+
 ## **Team**
 * Shivani Gade: sgade@pace.edu, Developer, and Tester
 * Chinmay Deshpande: cd29588n@pace.edu, Developer, and Tester
