@@ -1,7 +1,7 @@
 # FinAssist
 
 ## **Pictures**
-![](https://github.com/rohanraygade?tab=repositories)
+![]([[https://github.com/rohanraygade/repository/blob/master/img/octocat.png|alt=octocat]])
 
 ## **Team**
 * Shivani Gade: sgade@pace.edu, Developer, and Tester
