@@ -1,7 +1,7 @@
 # FinAssist
 
 ## **Pictures**
-![Ankit Mohkar](https://drive.google.com/open?id=1LXrPwpl7uK-46IcJ-7RkQd29R-WkgWJv)
+![](https://github.com/rohanraygade?tab=repositories)
 
 ## **Team**
 * Shivani Gade: sgade@pace.edu, Developer, and Tester
