@@ -4,11 +4,11 @@
 ![Team FinAssist](https://github.com/gadeShivani/FinAssist/blob/master/Pictures/FinAssist.jpg)
 
 ## **Team**
-* Shivani Gade: sgade@pace.edu, Developer, and Tester
+* Ankit Mohokar: am97811n@pace.edu, Developer, and Tester
 * Chinmay Deshpande: cd29588n@pace.edu, Developer, and Tester
 * Rohan Raygade: rr21209n@pace.edu, Developer, and Tester
+* Shivani Gade: sgade@pace.edu, Developer, and Tester
 * Sayali Khare: sk16797n@pace.edu, Developer, and Tester
-* Ankit Mohokar: am97811n@pace.edu, Developer, and Tester
 
 ## **App Description**
 FinAssist is an app, built to solve your finance related queries with the help of a Chatbot(Online virtual Assistant), Track expenses, suggests a better way to manage your money, account and use blockchain technology to commit money transactions on the go.
