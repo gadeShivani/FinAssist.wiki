@@ -1,7 +1,7 @@
 # FinAssist
 
 ## **Pictures**
-![](https://drive.google.com/open?id=1LXrPwpl7uK-46IcJ-7RkQd29R-WkgWJv)
+![Ankit Mohokar](https://github.com/gadeShivani/FinAssist/blob/master/Pictures/Ankit%20Mohokar.jpeg)
 
 ## **Team**
 * Shivani Gade: sgade@pace.edu, Developer, and Tester
