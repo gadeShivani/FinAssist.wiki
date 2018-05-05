@@ -2,6 +2,7 @@
 
 ## **Pictures**
 ![Ankit Mohokar](https://github.com/gadeShivani/FinAssist/blob/master/Pictures/Ankit%20Mohokar.jpeg)
+![Rohan Raygade](https://github.com/gadeShivani/FinAssist/blob/master/Pictures/Rohan%20Raygade.jpg)
 
 ## **Team**
 * Shivani Gade: sgade@pace.edu, Developer, and Tester
