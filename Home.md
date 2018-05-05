@@ -27,7 +27,7 @@ FinAssist is an app, built to solve your finance related queries with the help o
 ## **Architecture & Design**
 <a href="">Preliminary Design Prototype</a>
 
-<a href=""> Architecture </a>
+<a href="https://drive.google.com/open?id=1GnoTtHtV1tqjnoKMgH7rNAfKpdxqE_Ln"> Architecture </a>
 
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
