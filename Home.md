@@ -28,6 +28,7 @@ FinAssist is an app, built to solve your finance related queries with the help o
 <a href="">Preliminary Design Prototype</a>
 
 <a href="https://drive.google.com/open?id=1GnoTtHtV1tqjnoKMgH7rNAfKpdxqE_Ln"> Architecture </a>
+<a href="https://drive.google.com/open?id=1lib8xz5vzsuR_R0Ov1Wy1Cxj2KgiNf92"> ChatBot Architecture </a>
 
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
