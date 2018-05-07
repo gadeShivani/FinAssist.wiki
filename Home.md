@@ -22,7 +22,7 @@ FinAssist is an app, built to solve your finance related queries with the help o
 ## **Product Backlog**
 <a href="https://drive.google.com/open?id=10Z4XFStg-6WQdT0H7Dpdh3Ywm9tMlE1E"> Requirements Discovery </a>
 
-<a href=""> Product Backlog </a>
+<a href="https://docs.google.com/spreadsheets/d/1CECp117ulcOIr0DAYPKoxvHw0rxvVn29xrREvgdCbgs/edit?usp=sharing"> Product Backlog </a>
 
 ## **Architecture & Design**
 
