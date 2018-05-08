@@ -33,7 +33,10 @@ FinAssist is an app, built to solve your finance related queries with the help o
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
 ## **Sprints**
-
+<a href="https://docs.google.com/spreadsheets/d/1CECp117ulcOIr0DAYPKoxvHw0rxvVn29xrREvgdCbgs/edit?usp=sharing">Sprint 1</a>
+<a href="https://docs.google.com/spreadsheets/d/1CECp117ulcOIr0DAYPKoxvHw0rxvVn29xrREvgdCbgs/edit?usp=sharing">Sprint 2</a>
+<a href="https://docs.google.com/spreadsheets/d/1CECp117ulcOIr0DAYPKoxvHw0rxvVn29xrREvgdCbgs/edit?usp=sharing">Sprint 3</a>
+<a href="https://docs.google.com/spreadsheets/d/1CECp117ulcOIr0DAYPKoxvHw0rxvVn29xrREvgdCbgs/edit?usp=sharing">Sprint 4</a>
 ## **Code**
 <a href="">Link to the code.</a>
 
