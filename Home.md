@@ -35,7 +35,7 @@ Links to all the architecture and design artifacts. Initial design and iteration
 <a href="https://docs.google.com/spreadsheets/d/17KupKGeywzGc_it-kKJJf4Nife6G8BVrVyyEPYrL5po/edit?usp=sharing">Sprint 4</a>
 
 ## **Burn down Charts**
-<a href="https://docs.google.com/spreadsheets/d/19tAqRzcLL52-btCEBD_1rnevwvetbbXa98vVNpFfdeg/edit?usp=sharing">Sprint 1</a>
+<a href="https://docs.google.com/spreadsheets/d/19tAqRzcLL52-btCEBD_1rnevwvetbbXa98vVNpFfdeg/edit?usp=sharing">Burn down charts</a>
 
 ## **Presentation**
 <a href="https://drive.google.com/open?id=1nsMlq_ukC1VllK8FyDG-84K_HGf3dzkK
