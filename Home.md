@@ -44,7 +44,7 @@ Links to all the architecture and design artifacts. Initial design and iteration
 <a href="">Reflection on the process used during the project </a>
 
 ## **Presentation**
-<a href="https://docs.google.com/presentation/d/1kkZi-bNcOEWyesg8G0ZPo8sgAJza2NLeGoO2MnqEHA0/edit?usp=sharing
+<a href="https://drive.google.com/open?id=1nsMlq_ukC1VllK8FyDG-84K_HGf3dzkK
 ">PowerPoint Presentation</a>
 
 ## **Poster**
