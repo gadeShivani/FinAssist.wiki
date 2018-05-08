@@ -1,7 +1,7 @@
 # FinAssist
 
 ## **Pictures**
-![Team FinAssist](https://github.com/gadeShivani/FinAssist/blob/master/Pictures/FinAssist.jpg)
+![Team FinAssist](https://github.com/gadeShivani/FinAssist/blob/temporaryBranch/Pictures/FinAssist.jpg)
 
 ## **Team**
 * Ankit Mohokar: am97811n@pace.edu, Developer, and Tester
