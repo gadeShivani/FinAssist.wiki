@@ -16,11 +16,7 @@ FinAssist is an app, built to solve your finance related queries with the help o
 ## **Idea Proposal**
 <a href="https://docs.google.com/document/d/1P7ArXjzLmFaId-88WLrxjbd5woJKNd2dagzM4hGIGxc/edit?usp=sharing">Idea Proposal</a>
 
-## **Calendar**
-<a href=""> Calendar </a>
-
 ## **Product Backlog**
-<a href="https://drive.google.com/open?id=10Z4XFStg-6WQdT0H7Dpdh3Ywm9tMlE1E"> Requirements Discovery </a>
 
 <a href="https://docs.google.com/spreadsheets/d/1CECp117ulcOIr0DAYPKoxvHw0rxvVn29xrREvgdCbgs/edit?usp=sharing"> Product Backlog </a>
 
@@ -33,22 +29,17 @@ FinAssist is an app, built to solve your finance related queries with the help o
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
 ## **Sprints**
-<a href="https://docs.google.com/spreadsheets/d/1CECp117ulcOIr0DAYPKoxvHw0rxvVn29xrREvgdCbgs/edit?usp=sharing">Sprint 1</a>
-<a href="https://docs.google.com/spreadsheets/d/1CECp117ulcOIr0DAYPKoxvHw0rxvVn29xrREvgdCbgs/edit?usp=sharing">Sprint 2</a>
-<a href="https://docs.google.com/spreadsheets/d/1CECp117ulcOIr0DAYPKoxvHw0rxvVn29xrREvgdCbgs/edit?usp=sharing">Sprint 3</a>
-<a href="https://docs.google.com/spreadsheets/d/1CECp117ulcOIr0DAYPKoxvHw0rxvVn29xrREvgdCbgs/edit?usp=sharing">Sprint 4</a>
-## **Code**
-<a href="">Link to the code.</a>
+<a href="https://docs.google.com/spreadsheets/d/17KupKGeywzGc_it-kKJJf4Nife6G8BVrVyyEPYrL5po/edit?usp=sharing">Sprint 1</a>
+<a href="https://docs.google.com/spreadsheets/d/17KupKGeywzGc_it-kKJJf4Nife6G8BVrVyyEPYrL5po/edit?usp=sharing">Sprint 2</a>
+<a href="https://docs.google.com/spreadsheets/d/17KupKGeywzGc_it-kKJJf4Nife6G8BVrVyyEPYrL5po/edit?usp=sharing">Sprint 3</a>
+<a href="https://docs.google.com/spreadsheets/d/17KupKGeywzGc_it-kKJJf4Nife6G8BVrVyyEPYrL5po/edit?usp=sharing">Sprint 4</a>
 
-## **Process description**
-<a href="">Reflection on the process used during the project </a>
+## **Burn down Charts**
+<a href="https://docs.google.com/spreadsheets/d/19tAqRzcLL52-btCEBD_1rnevwvetbbXa98vVNpFfdeg/edit?usp=sharing">Sprint 1</a>
 
 ## **Presentation**
 <a href="https://drive.google.com/open?id=1nsMlq_ukC1VllK8FyDG-84K_HGf3dzkK
 ">PowerPoint Presentation</a>
-
-## **Poster**
-<a href="" /></a>
 
 ## **Communications**
 
