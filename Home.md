@@ -38,7 +38,7 @@ Links to all the architecture and design artifacts. Initial design and iteration
 <a href="https://docs.google.com/spreadsheets/d/19tAqRzcLL52-btCEBD_1rnevwvetbbXa98vVNpFfdeg/edit?usp=sharing">Burn down charts</a>
 
 ## **Presentation**
-<a href="https://drive.google.com/open?id=1n4do0EArkl7CmcAD1TAMBP5RVf8jDq-z">PowerPoint Presentation Semester I</a>
+<a href="https://drive.google.com/open?id=1n4do0EArkl7CmcAD1TAMBP5RVf8jDq-z">PowerPoint Presentation Semester I</a> <br>
 <a href="https://drive.google.com/open?id=1n4do0EArkl7CmcAD1TAMBP5RVf8jDq-z">PowerPoint Presentation Semester II - Sprint 1</a>
 
 ## **Communications**
