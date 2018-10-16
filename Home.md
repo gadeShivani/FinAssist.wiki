@@ -39,7 +39,7 @@ Links to all the architecture and design artifacts. Initial design and iteration
 
 ## **Presentation**
 <a href="https://drive.google.com/open?id=1n4do0EArkl7CmcAD1TAMBP5RVf8jDq-z">PowerPoint Presentation Semester I</a> <br>
-<a href="https://drive.google.com/open?id=1n4do0EArkl7CmcAD1TAMBP5RVf8jDq-z">PowerPoint Presentation Semester II - Sprint 1</a>
+<a href="https://drive.google.com/open?id=1FlbpVe-p56hD-jnHB7QMaGcx_etjE5h4">PowerPoint Presentation Semester II - Sprint 1</a>
 
 ## **Communications**
 
