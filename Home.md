@@ -41,8 +41,13 @@ Links to all the architecture and design artifacts. Initial design and iteration
 <a href="https://docs.google.com/spreadsheets/d/19tAqRzcLL52-btCEBD_1rnevwvetbbXa98vVNpFfdeg/edit?usp=sharing">Burn down charts</a>
 
 ## **Presentation**
-<a href="https://drive.google.com/open?id=1n4do0EArkl7CmcAD1TAMBP5RVf8jDq-z">PowerPoint Presentation Semester I</a> <br>
-<a href="https://drive.google.com/open?id=1FlbpVe-p56hD-jnHB7QMaGcx_etjE5h4">PowerPoint Presentation Semester II - Sprint 1</a>
+<a href="https://drive.google.com/open?id=1n4do0EArkl7CmcAD1TAMBP5RVf8jDq-z">PowerPoint Presentation Semester I</a> <br/>
+<a href="https://drive.google.com/open?id=1FlbpVe-p56hD-jnHB7QMaGcx_etjE5h4">PowerPoint Presentation Semester II - Sprint 1</a> <br/>
+<a href="https://drive.google.com/file/d/19n25WelJOTc4inA8smdvYEoNoGCMxs7w/view?usp=sharing">PowerPoint Presentation Semester II - Sprint 2</a> <br/>
+<a href="https://drive.google.com/file/d/18VFEW5g6NOGYony4SssWn_9EsBOu7mLy/view?usp=sharing">PowerPoint Presentation Semester II - Sprint 3</a> <br>
+<a href="https://drive.google.com/open?id=1FlbpVe-p56hD-jnHB7QMaGcx_etjE5h4">PowerPoint Presentation Semester II - Sprint 4</a> <br/>
+
+
 
 ## **Communications**
 
