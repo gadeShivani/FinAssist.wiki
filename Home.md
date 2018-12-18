@@ -58,8 +58,13 @@ Links to all the architecture and design artifacts. Initial design and iteration
 ## **Tools**
 
 *       Google Docs, Sheets
-*       Eclipse (Java)
+*       Eclipse
 *       AIML/NLP
-*       Sketch
-*       SQL
-*       AWS
+*       Atom
+*       AWS, EC2
+
+## **Programming Languages and Scripts**
+
+*       JAVA
+*       Bootstrap,HTML,CSS,JQuery
+*       Javascript
