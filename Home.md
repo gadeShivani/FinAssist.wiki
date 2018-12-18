@@ -47,7 +47,8 @@ Links to all the architecture and design artifacts. Initial design and iteration
 <a href="https://drive.google.com/file/d/18VFEW5g6NOGYony4SssWn_9EsBOu7mLy/view?usp=sharing">PowerPoint Presentation Semester II - Sprint 3</a> <br>
 <a href="https://drive.google.com/open?id=1FlbpVe-p56hD-jnHB7QMaGcx_etjE5h4">PowerPoint Presentation Semester II - Sprint 4</a> <br/>
 
-
+## **User Manual**
+<a href="https://drive.google.com/open?id=1iq6E85DVwuPyG79nPJEcIA7Hvd0DZFBF">User Manual</a>
 
 ## **Communications**
 
@@ -59,7 +60,6 @@ Links to all the architecture and design artifacts. Initial design and iteration
 *       Google Docs, Sheets
 *       Eclipse (Java)
 *       AIML/NLP
-*       Android Studio/Xcode
 *       Sketch
 *       SQL
 *       AWS
