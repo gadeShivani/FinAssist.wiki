@@ -62,3 +62,4 @@ Links to all the architecture and design artifacts. Initial design and iteration
 *       Android Studio/Xcode
 *       Sketch
 *       SQL
+*       AWS
