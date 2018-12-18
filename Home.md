@@ -14,7 +14,7 @@
 FinAssist is an app, built to solve your finance related queries with the help of a Chatbot(Online virtual Assistant), Track expenses, suggests a better way to manage your money, account and use blockchain technology to commit money transactions on the go.
 
 ## **Idea Proposal**
-<a href="https://docs.google.com/document/d/1P7ArXjzLmFaId-88WLrxjbd5woJKNd2dagzM4hGIGxc/edit?usp=sharing">Idea Proposal</a>
+<a href="https://drive.google.com/drive/folders/1OUzcxvCDbCm-ugvWyda7LEcAmtrW2RuT">Idea Proposal</a>
 
 ## **Product Backlog**
 
